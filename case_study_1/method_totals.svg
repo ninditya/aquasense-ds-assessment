@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Total Counts by Method</text>
+<line x1="120" y1="60" x2="120" y2="390" stroke="#333" stroke-width="1"/>
+<line x1="120" y1="390" x2="860" y2="390" stroke="#333" stroke-width="1"/>
+<rect x="120" y="73.75" width="539.2343541944074" height="82.5" fill="#2a9d8f"/>
+<text x="110" y="115.0" text-anchor="end" font-family="Arial" font-size="12" dominant-baseline="middle">Method 1</text>
+<text x="665.2343541944074" y="115.0" text-anchor="start" font-family="Arial" font-size="12" dominant-baseline="middle">5.47M</text>
+<rect x="120" y="183.75" width="740.0" height="82.5" fill="#2a9d8f"/>
+<text x="110" y="225.0" text-anchor="end" font-family="Arial" font-size="12" dominant-baseline="middle">Method 2</text>
+<text x="866.0" y="225.0" text-anchor="start" font-family="Arial" font-size="12" dominant-baseline="middle">7.51M</text>
+<rect x="120" y="293.75" width="732.3635153129161" height="82.5" fill="#2a9d8f"/>
+<text x="110" y="335.0" text-anchor="end" font-family="Arial" font-size="12" dominant-baseline="middle">Method 3</text>
+<text x="858.3635153129161" y="335.0" text-anchor="start" font-family="Arial" font-size="12" dominant-baseline="middle">7.43M</text>
+<text x="450.0" y="435" text-anchor="middle" font-family="Arial" font-size="12">Total Count</text>
+</svg>

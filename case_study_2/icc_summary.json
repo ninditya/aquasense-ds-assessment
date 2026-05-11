@@ -1,0 +1,7 @@
+{
+  "icc_all_rows": 0.901,
+  "icc_nonzero_rows": 0.889,
+  "n_total": 120,
+  "n_nonzero": 43,
+  "spearman_anomaly_note": "CCC=0.987 vs Spearman=0.629: zero-inflation (6 M2-zeros, 11 M3-zeros). CCC is the reliable metric."
+}

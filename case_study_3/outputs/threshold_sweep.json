@@ -1,0 +1,26 @@
+{
+  "best_f1_on_pr_curve": 0.5936920222634509,
+  "best_f1_rec": 0.5186385737439222,
+  "best_f1_prec": 0.6941431670281996,
+  "default_conf_metrics": {
+    "tp": 321,
+    "fp": 155,
+    "fn": 296,
+    "precision": 0.6743697478991597,
+    "recall": 0.520259319286872,
+    "f1": 0.5873741994510522,
+    "ap50": 0.4100074801288062,
+    "mean_iou_tp": 0.8315383045634072
+  },
+  "non_plastic_breakdown": {
+    "glass_beverage_bottles": 51,
+    "paper_cups": 23,
+    "aluminum_soda_cans": 14
+  },
+  "plastic_breakdown": {
+    "plastic_water_bottles": 414,
+    "plastic_soda_bottles": 62
+  },
+  "total_gt_boxes": 617,
+  "note": "PR curve shows best achievable F1. At default conf=0.25 we operate at the lower-recall end of the curve. No single threshold achieves both precision > 0.70 AND recall > 0.70 simultaneously."
+}

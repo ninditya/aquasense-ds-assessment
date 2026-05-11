@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data — raw source (do not commit; retrieve from data owner)
+"Dataset 1.xlsx"
+*.xlsx
+*.xls
+
+# Case Study 3 — large assets tracked via Git LFS
+# (ensure `git lfs track` has been run before committing these)
+case_study_3/images/
+case_study_3/labels/
+case_study_3/__pycache__/
+
+# Ultralytics run artefacts
+runs/
+
+# Secrets / credentials
+.env
+*.pem
+*.key

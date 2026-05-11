@@ -1,0 +1,5 @@
+abundance_tier,n_rows,mean_abs_pct_diff,genera
+high,14,0.6413,"Chlamydomonas,Chlorella,Oscillatoria,Pyramimonas"
+low,15,1.9111,"Anabaena,Chromulina,Chrysochromulina,Dunaliella,Merismopedia,Microcystis,Pyramimonas,Spirulina,Tetraselmis"
+mid,14,1.6253,"Anabaena,Chlamydomonas,Chromulina,Dunaliella,Microcystis,Pyramimonas"
+zero,77,0.0,"Anabaenopsis,Aphanocapsa,Chroococcus,Chroomonas,Chrysochromulina,Cryptomonas,Dunaliella,Gleocystis,Golenkinia,Gonyostomum,Merismopedia,Oocystis,Phormidium,Radiosphaera,Spirulina,Stigonema,Tetraselmis"

@@ -1,0 +1,9 @@
+{
+  "total_images": 378,
+  "images_with_gt_boxes": 378,
+  "total_gt_boxes": 617,
+  "min_boxes_per_image": 1,
+  "median_boxes_per_image": 1.0,
+  "mean_boxes_per_image": 1.6322751322751323,
+  "max_boxes_per_image": 13
+}

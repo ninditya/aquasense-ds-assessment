@@ -1,0 +1,14 @@
+metric,value
+Chlorella,4542500.0
+Oscillatoria,1564166.6666666667
+Prymnesium,215833.33333333334
+Chlamydomonas,186666.66666666666
+Pyramimonas,92083.33333333333
+toxic_pct,71.11003686023325
+non_toxic_pct,28.38237959997583
+unknown_pct,0.507583539790924
+toxic_pct_known,71.47282113574248
+non_toxic_pct_known,28.527178864257518
+method_1_total,5472500.0
+method_2_total,7510000.0
+method_3_total,7432500.0

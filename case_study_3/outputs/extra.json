@@ -1,0 +1,8 @@
+{
+  "non_plastic_predictions_filtered_out": 88,
+  "total_plastic_predictions": 476,
+  "plastic_model_class_ids": [
+    3,
+    4
+  ]
+}
